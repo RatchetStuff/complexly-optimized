@@ -1,13 +1,13 @@
 name = "Emberbium"
-filename = "emberbium-0.3.32-beta.122-mc1.20.1.jar"
+filename = "emberbium-0.3.32-beta.122-dirty-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "49edd227ab537a3024e09bd4f827b2eac321bd5e"
+hash = "cbb310f377bf3b7e98db412d0e7ca012d731cfbe"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9845184
+file-id = 9867303
 project-id = 1679656
