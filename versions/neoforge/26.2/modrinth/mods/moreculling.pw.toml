@@ -1,13 +1,13 @@
 name = "More Culling"
-filename = "moreculling-neoforge-26.2-1.8.3.jar"
+filename = "moreculling-neoforge-26.2-1.8.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/51shyZVL/versions/617OTfDa/moreculling-neoforge-26.2-1.8.3.jar"
+url = "https://cdn.modrinth.com/data/51shyZVL/versions/5puoYTHK/moreculling-neoforge-26.2-1.8.4.jar"
 hash-format = "sha512"
-hash = "2dbc954d46dc638396b475c3d709b1117f5ed3c5b5a6a2aa6274f942e0050fc75d48bae8f2e34a7a97c9aa87c8fae01cb844c8cfa4cdf388061e20095797c294"
+hash = "12bbe87cb1b2bd32468da5a0a7080fb0010b55f942bcfe8db1446d4f4046b50733ea43420a8a083051d9c13b61361bbb11a5b4e617a3ecd77e2c6e3704116e01"
 
 [update]
 [update.modrinth]
 mod-id = "51shyZVL"
-version = "617OTfDa"
+version = "5puoYTHK"
