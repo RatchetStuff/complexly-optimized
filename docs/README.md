@@ -31,10 +31,12 @@ Features
 Development
 -----------
 
+### Container-based (recommended)
+
+A `Dockerfile` is included in the repository which builds an image based on Alpine Linux, containing `packwiz`, dependencies and other tools. Do bind-mount the repository to `/root/source` before developing.
+
+It is recommended to use rootless Podman. Bind-mounting the repository to anywhere else is not supported, the `Dockerfile` is not designed for that.
+
 ### Shell-based
 
 Various shell scripts written in `bash` are provided in the repository with `-?|--help` included. Do install `bash` and `git`, then clone the repository through `git` before developing.
-
-### Container-based
-
-A `Dockerfile` is included in the repository which builds an image based on Alpine Linux, containing `packwiz` and other dependencies. Do mount the repository to `/root/src` before developing.
