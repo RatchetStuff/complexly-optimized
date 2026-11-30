@@ -5,7 +5,7 @@ RUN go install github.com/packwiz/packwiz@latest
 # Setup environment
 FROM docker.io/library/alpine:edge
 COPY --from=go-builder /go/bin/packwiz /usr/local/bin/packwiz
-RUN apk add --no-cache bash bat eza fish git micro ripgrep starship tmux zsh
+RUN apk add --no-cache bash bat eza fish git just micro ripgrep starship tmux zsh
 
 # Init config
 RUN mkdir --parents /root/.config/fish
