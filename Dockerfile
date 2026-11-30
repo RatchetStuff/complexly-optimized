@@ -1,8 +1,20 @@
-FROM docker.io/library/golang:alpine AS builder
+# Build necessary packages
+FROM docker.io/library/golang:alpine AS go-builder
 RUN go install github.com/packwiz/packwiz@latest
 
-FROM docker.io/library/alpine:latest
-RUN apk add --no-cache bash git
-COPY --from=builder /go/bin/packwiz /usr/local/bin/packwiz
+# Setup environment
+FROM docker.io/library/alpine:edge
+COPY --from=go-builder /go/bin/packwiz /usr/local/bin/packwiz
+RUN apk add --no-cache bash bat eza fish git micro ripgrep starship tmux zsh
 
-WORKDIR /root/src
+# Init config
+RUN mkdir --parents /root/.config/fish
+
+# Init starship
+RUN printf 'eval "$(starship init bash)"' >> /root/.bashrc \
+  && printf 'eval "$(starship init zsh)"' >> /root/.zshrc \
+  && printf 'starship init fish | source' >> /root/.config/fish/config.fish
+
+# Finalize environment
+WORKDIR /root/source
+CMD ["bash"]
