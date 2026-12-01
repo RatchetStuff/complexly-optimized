@@ -17,7 +17,7 @@ jobs:
 
     env:
       ref: 'refs/heads/release'
-    
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -28,7 +28,7 @@ jobs:
         uses: actions/setup-go@v7
         with:
           cache: false
-      
+
       - name: Setup packwiz
         run: go install github.com/packwiz/packwiz@latest
 
@@ -66,7 +66,7 @@ jobs:
       - name: Refresh packs
         shell: bash
         run: scripts/refresh.sh
-      
+
       - name: Update pack version
         env:
           release_version: ${{ steps.create-version.outputs.version }}
@@ -93,10 +93,10 @@ jobs:
         with:
           commit_message: "chore: apply automatic changes"
           tag_name: ${{ steps.create-version.outputs.version }}
-      
+
       - name: Export modpack
         run: scripts/export.sh
-      
+
       - name: Release modpack
         if: github.ref == env.ref
         uses: Kira-NT/mc-publish@v3
