@@ -12,8 +12,8 @@ RUN mkdir --parents /root/.config/fish
 
 # Init starship
 RUN printf 'eval "$(starship init bash)"' >> /root/.bashrc \
-  && printf 'eval "$(starship init zsh)"' >> /root/.zshrc \
-  && printf 'starship init fish | source' >> /root/.config/fish/config.fish
+	&& printf 'eval "$(starship init zsh)"' >> /root/.zshrc \
+	&& printf 'starship init fish | source' >> /root/.config/fish/config.fish
 
 # Finalize environment
 WORKDIR /root/source

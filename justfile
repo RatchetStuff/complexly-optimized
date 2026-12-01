@@ -1,6 +1,6 @@
 # Default command when running `just`
 default:
-  @just --list
+	@just --list
 
 # Export modpacks
 build *VERSIONS:
