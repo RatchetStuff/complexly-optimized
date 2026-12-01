@@ -1,108 +1,108 @@
 name: Release
 
 permissions:
-  contents: write
+	contents: write
 
 on:
-  workflow_dispatch:
+	workflow_dispatch:
 
 concurrency:
-  group: packwiz-${{ github.ref }}
-  cancel-in-progress: false
-  queue: max
+	group: packwiz-${{ github.ref }}
+	cancel-in-progress: false
+	queue: max
 
 jobs:
-  release:
-    runs-on: ubuntu-26.04
+	release:
+		runs-on: ubuntu-26.04
 
-    env:
-      ref: 'refs/heads/release'
-    
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
+		env:
+			ref: 'refs/heads/release'
 
-      - name: Setup Go
-        uses: actions/setup-go@v7
-        with:
-          cache: false
-      
-      - name: Setup packwiz
-        run: go install github.com/packwiz/packwiz@latest
+		steps:
+			- name: Checkout repository
+				uses: actions/checkout@v7
+				with:
+					fetch-depth: 0
 
-      - name: Cache packwiz
-        uses: actions/cache@v6
-        with:
-          path: ~/.cache/packwiz
-          key: packwiz-cache-${{ hashFiles('versions/**/*.pw.toml') }}
-          restore-keys: packwiz-cache-
+			- name: Setup Go
+				uses: actions/setup-go@v7
+				with:
+					cache: false
 
-      - name: Find previous tag
-        id: previous_tag
-        shell: bash
-        run: |
-          previous_tag=$(git tag --sort=-version:refname | head -n 1)
-          if [[ -z "$previous_tag" ]]; then
-            echo "No previous tag found"
-            exit 1
-          fi
-          echo "tag=$previous_tag" >> "$GITHUB_OUTPUT"
+			- name: Setup packwiz
+				run: go install github.com/packwiz/packwiz@latest
 
-      - name: Create version
-        id: create-version
-        shell: bash
-        run: |
-          export TZ='UTC'
+			- name: Cache packwiz
+				uses: actions/cache@v6
+				with:
+					path: ~/.cache/packwiz
+					key: packwiz-cache-${{ hashFiles('versions/**/*.pw.toml') }}
+					restore-keys: packwiz-cache-
 
-          year=$(date -u +'%y')
-          month=$(date -u +'%m')
-          patch=$(git tag -l "${year}.${month}.*" | wc -l)
+			- name: Find previous tag
+				id: previous_tag
+				shell: bash
+				run: |
+					previous_tag=$(git tag --sort=-version:refname | head -n 1)
+					if [[ -z "$previous_tag" ]]; then
+						echo "No previous tag found"
+						exit 1
+					fi
+					echo "tag=$previous_tag" >> "$GITHUB_OUTPUT"
 
-          version="${year}.${month}.${patch}"
-          echo "version=$version" >> "$GITHUB_OUTPUT"
+			- name: Create version
+				id: create-version
+				shell: bash
+				run: |
+					export TZ='UTC'
 
-      - name: Refresh packs
-        shell: bash
-        run: scripts/refresh.sh
-      
-      - name: Update pack version
-        env:
-          release_version: ${{ steps.create-version.outputs.version }}
-          previous_tag: ${{ steps.previous_tag.outputs.tag }}
-        shell: bash
-        run: |
-          find versions -type f -name 'pack.toml' -print0 | while IFS= read -r -d '' filepath; do
-            dir=$(dirname "$filepath")
-            if [[ -n "${{ env.previous_tag }}" ]] && git diff --quiet "${{ env.previous_tag }}" -- "$dir"; then
-              continue
-            fi
+					year=$(date -u +'%y')
+					month=$(date -u +'%m')
+					patch=$(git tag -l "${year}.${month}.*" | wc -l)
 
-            IFS='/' read -ra parts <<< "${filepath#versions/}"
-            loader="${parts[0]}"
-            minecraft="${parts[1]}"
+					version="${year}.${month}.${patch}"
+					echo "version=$version" >> "$GITHUB_OUTPUT"
 
-            pack_version="${{ env.release_version }}+mc${minecraft}.${loader}"
-            sed -i -E "s/^version = .*/version = \"${pack_version}\"/" "$filepath"
-          done
+			- name: Refresh packs
+				shell: bash
+				run: scripts/refresh.sh
 
-      - name: Commit release
-        if: github.ref == env.ref
-        uses: stefanzweifel/git-auto-commit-action@v7
-        with:
-          commit_message: "chore: apply automatic changes"
-          tag_name: ${{ steps.create-version.outputs.version }}
-      
-      - name: Export modpack
-        run: scripts/export.sh
-      
-      - name: Release modpack
-        if: github.ref == env.ref
-        uses: Kira-NT/mc-publish@v3
-        with:
-          github-tag: ${{ steps.create-version.outputs.version }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+			- name: Update pack version
+				env:
+					release_version: ${{ steps.create-version.outputs.version }}
+					previous_tag: ${{ steps.previous_tag.outputs.tag }}
+				shell: bash
+				run: |
+					find versions -type f -name 'pack.toml' -print0 | while IFS= read -r -d '' filepath; do
+						dir=$(dirname "$filepath")
+						if [[ -n "${{ env.previous_tag }}" ]] && git diff --quiet "${{ env.previous_tag }}" -- "$dir"; then
+							continue
+						fi
 
-          files: bin/*
-          version: ${{ steps.create-version.outputs.version }}
+						IFS='/' read -ra parts <<< "${filepath#versions/}"
+						loader="${parts[0]}"
+						minecraft="${parts[1]}"
+
+						pack_version="${{ env.release_version }}+mc${minecraft}.${loader}"
+						sed -i -E "s/^version = .*/version = \"${pack_version}\"/" "$filepath"
+					done
+
+			- name: Commit release
+				if: github.ref == env.ref
+				uses: stefanzweifel/git-auto-commit-action@v7
+				with:
+					commit_message: "chore: apply automatic changes"
+					tag_name: ${{ steps.create-version.outputs.version }}
+
+			- name: Export modpack
+				run: scripts/export.sh
+
+			- name: Release modpack
+				if: github.ref == env.ref
+				uses: Kira-NT/mc-publish@v3
+				with:
+					github-tag: ${{ steps.create-version.outputs.version }}
+					github-token: ${{ secrets.GITHUB_TOKEN }}
+
+					files: bin/*
+					version: ${{ steps.create-version.outputs.version }}
