@@ -2,8 +2,10 @@
 default:
 	@just --list
 
+alias build := export
+
 # Export modpacks
-build *VERSIONS:
+export:
 	scripts/export.sh
 
 # Refresh modpacks
