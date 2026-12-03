@@ -5,8 +5,8 @@ default:
 alias build := export
 
 # Export modpacks
-export:
-	scripts/export.sh
+export *FLAGS:
+	scripts/export.sh {{ FLAGS }}
 
 # Refresh modpacks
 refresh:
