@@ -47,7 +47,7 @@ while [[ "$#" -gt 0 ]]; do
 	esac
 	shift "$(( ${#args[@]} + 1 ))"
 done
-unset -f init_args
+unset -f init_args parse_pairs
 unset -v args
 
 # Upgrade loaders
