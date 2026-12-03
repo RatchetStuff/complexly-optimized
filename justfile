@@ -15,3 +15,6 @@ refresh:
 # Upgrade modpacks
 upgrade:
 	scripts/upgrade.sh
+
+upgrade-loaders *FLAGS:
+	scripts/upgrade/loaders.sh {{ FLAGS }}
