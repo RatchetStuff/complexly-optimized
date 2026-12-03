@@ -1,8 +1,6 @@
 <div align="center">
 <h1>Complexly Optimized</h1>
-Yet another optimization modpack based on my own philosophy. It's FOSS!
-<br />
-<br />
+<p>Yet another optimization modpack based on my own philosophy. It's FOSS!</p>
 <a href="https://github.com/RatchetStuff/complexly-optimized">GitHub</a>
 |
 <a href="https://modrinth.com/project/C5YzQQgW">Modrinth</a>
@@ -13,7 +11,10 @@ Yet another optimization modpack based on my own philosophy. It's FOSS!
 What's This?
 ------------
 
-This is a _(complex)_ optimization modpack based on my own philosophy! It's free, open-source, and mostly suckless! Inspired by [Simply Optimized](https://modrinth.com/modpack/sop), which is under public domain too.
+This is a _(complex)_ optimization modpack based on my own philosophy! It's 
+free, open-source, and mostly suckless! Inspired by 
+[Simply Optimized](https://modrinth.com/project/BYfVnHa7), which is under 
+public domain too.
 
 Features
 --------
@@ -23,18 +24,29 @@ Features
 - Curated wiki pages.
 - Distributions for different platforms.
 - Minimal extra features, including:
-  - Config Manager, to provide configs that will not replace user-made configs on update. Supports updating configs to the latest provided by the modpack.
-  - Crash Assistant (without annoyances), to make crashes easier to understand and debug.
+  - Config Manager, to provide configs that will not replace user-made configs 
+  on update. Supports updating configs to the latest provided by the modpack.
+  - Crash Assistant (without annoyances), to make crashes easier to understand 
+  and debug.
   - Dynamic FPS, to reduce usage in the background and uncap menu FPS.
   - No chat signing, without adding extra mods.
 
 Development
 -----------
 
+### Container-based (recommended)
+
+A `Dockerfile` is included in the repository which builds an image based on
+Alpine Linux, containing `packwiz`, dependencies and other tools. Do bind-mount 
+the repository to `/root/source` before developing.
+
+It is recommended to use rootless Podman. Bind-mounting the repository to 
+anywhere else is not supported, the `Dockerfile` is not designed for that.
+
 ### Shell-based
 
-Various shell scripts written in `bash` are provided in the repository with `-?|--help` included. Do install `bash` and `git`, then clone the repository through `git` before developing.
+Various shell scripts written in `bash` are provided in the repository with 
+`-?|--help` included. Do install `bash` and `git`, then clone the repository 
+through `git` before developing.
 
-### Container-based
-
-A `Dockerfile` is included in the repository which builds an image based on Alpine Linux, containing `packwiz` and other dependencies. Do mount the repository to `/root/src` before developing.
+Note that this will be phased out eventually with the addition of a justfile.

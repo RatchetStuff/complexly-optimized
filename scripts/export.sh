@@ -1,66 +1,89 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Arguments (uses eza as format)
-while [[ $# -gt 0 ]]; do
-  HELP_USAGE="\033[1;4mUsage:\033[0m \033[1m$0\033[0m [OPTIONS]"
-  case "$1" in
-    '-?'|--help)
-      echo -e "Export modpacks
+# Constants
+declare -r REPOSITORY=$( git rev-parse --show-toplevel )
+declare -r BIN="${REPOSITORY}/bin"
 
-$HELP_USAGE
+# Variables
+declare -a set_versions=()
 
-\033[1;4mOPTIONS:\033[0m
-  \033[1m-?, --help\033[0m  print help"
-      exit 0
-      ;;
-    *)
-      echo -e "\033[1;31merror:\033[0m unexpected argument '\033[33m$1\033[0m' found
-
-$HELP_USAGE
-
-For more information, try '\033[1m--help\033[0m'."
-      exit 1
-      ;;
-  esac
+# Arguments
+init_args() {
+	declare -ag args=()
+	shift
+	while [[ "$#" -gt 0 && "$1" != -* ]]; do
+		args+=("$1")
+		shift
+	done
+}
+while [[ "$#" -gt 0 ]]; do
+	init_args "$@"
+	case "$1" in
+		-o|--only)
+			for i in "${args[@]}"; do
+				set_versions+=("$i")
+			done
+			;;
+	esac
+	shift "$(( ${#args[@]} + 1 ))"
 done
+unset -f init_args
+unset -v args
 
-REPOSITORY=$(git rev-parse --show-toplevel)
-
-# Create 'bin' folder
-BIN="$REPOSITORY/bin"
+# Create 'bin' directory
 if [[ -d "$BIN" ]]; then
-  rm -r "$BIN"
+	rm -r "$BIN"
 fi
 mkdir -p "$BIN"
 
 # Export modpacks
-find "$REPOSITORY/versions" -type f -name 'pack.toml' -print0 | while IFS= read -r -d '' filepath; do
-  dir=$(dirname "$filepath")
-  (
-    cd "$dir"
+find "${REPOSITORY}/versions" -type f -name 'pack.toml' -print0 | while IFS= read -r -d '' filepath; do
+	dir=$(dirname "$filepath")
+	(
+		cd "$dir"
 
-    IFS='/' read -ra parts <<< "${filepath#"$REPOSITORY/versions/"}"
-    loader="${parts[0]}"
-    mc_version="${parts[1]}"
-    distribution="${parts[2]}"
-    
-    case "$distribution" in
-      curseforge)
-        output=$(packwiz cf export)
-        mv *.zip "$BIN"
-        ;;
-      modrinth)
-        output=$(packwiz mr export)
-        mv *.mrpack "$BIN"
-        ;;
-      *)
-        echo "Unknown distribution: $distribution"
-        exit 1
-        ;;
-    esac
-    if [[ "$output" == *'Modpack exported to '* ]]; then
-      echo "Modpack exported (mc${mc_version}.${loader})"
-    fi
-  )
+		declare -a parts=()
+		IFS='/' read -ra parts <<< "${filepath#"${REPOSITORY}/versions/"}"
+		loader="${parts[0]}"
+		minecraft="${parts[1]}"
+		distribution="${parts[2]}"
+		unset -v parts
+
+		if [[ -n "${set_versions[*]}" ]]; then
+			target="mc${minecraft}.${loader}"
+
+			declare -i pass=0
+			for i in "${set_versions[@]}"; do
+				if [[ "$i" == "$target" ]]; then
+					pass=1
+					break
+				fi
+			done
+			unset -v target
+
+			if (( ! pass )); then
+				exit 0
+			fi
+			unset -v pass
+		fi
+
+		case "$distribution" in
+			curseforge)
+				output=$(packwiz cf export)
+				mv *.zip "$BIN"
+				;;
+			modrinth)
+				output=$(packwiz mr export)
+				mv *.mrpack "$BIN"
+				;;
+			*)
+				echo "error: Unknown distribution: $distribution" >&2
+				exit 1
+				;;
+			esac
+		if [[ -n "$output" && "$output" == *'Modpack exported to '* ]]; then
+			echo "Modpack exported (mc${minecraft}.${loader})"
+		fi
+	)
 done

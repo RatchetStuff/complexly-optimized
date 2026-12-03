@@ -1,13 +1,13 @@
 name = "Sodium"
-filename = "sodium-neoforge-0.8.13+mc1.21.1.jar"
+filename = "sodium-neoforge-0.8.14-beta.3-mc1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "1757289be21ed18db5b0d90703fa3db1b2de5693"
+hash = "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8756580
+file-id = 9877478
 project-id = 394468

@@ -1,82 +1,99 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-fabric_version=""
-quilt_version=""
+# Constants
+declare -r REPOSITORY=$(git rev-parse --show-toplevel)
 
-# Arguments (uses eza as format)
-while [[ $# -gt 0 ]]; do
-  HELP_USAGE="\033[1;4mUsage:\033[0m \033[1m$0\033[0m [OPTIONS]"
-  case "$1" in
-    -f|--fabric)
-      fabric_version="$2"
-      shift 2
-      ;;
-    -q|--quilt)
-      quilt_version="$2"
-      shift 2
-      ;;
-    '-?'|--help)
-      echo -e "Upgrade loaders in modpacks
+# Variables
+declare -i dry_run=0
+declare -A set_loader=(
+	[fabric]=''
+	[quilt]=''
+)
 
-$HELP_USAGE
+# Arguments
+init_args() {
+	declare -ag args=()
+	shift
+	while [[ "$#" -gt 0 && "$1" != -* ]]; do
+		args+=("$1")
+		shift
+	done
+}
+parse_pairs() {
+	local -n output_key="$2"
+	local -n output_value="$3"
 
-\033[1;4mOPTIONS:\033[0m
-  \033[1m-?, --help\033[0m              print help
-  \033[1m-f, --fabric\033[0m <VERSION>  migrate fabric loader
-  \033[1m-q, --quilt\033[0m <VERSION>   migrate quilt loader"
-      exit 0
-      ;;
-    *)
-      echo -e "\033[1;31merror:\033[0m unexpected argument '\033[33m$1\033[0m' found
-
-$HELP_USAGE
-
-For more information, try '\033[1m--help\033[0m'."
-      exit 1
-      ;;
-  esac
+	output_key="${1%%=*}"
+	output_value="${1#*=}"
+}
+while [[ "$#" -gt 0 ]]; do
+	init_args "$@"
+	case "$1" in
+		--dry-run)
+			# --dry-run
+			dry_run=1
+			;;
+		-s|--set)
+			# --set <key=value>
+			key=''
+			value=''
+			for i in "${args[@]}"; do
+				parse_pairs "$i" key value
+				set_loader["$key"]="$value"
+			done
+			unset -v key value
+			;;
+	esac
+	shift "$(( ${#args[@]} + 1 ))"
 done
+unset -f init_args parse_pairs
+unset -v args
 
 # Upgrade loaders
-REPOSITORY=$(git rev-parse --show-toplevel)
-find "$REPOSITORY/versions" -type f -name "pack.toml" -print0 | while IFS= read -r -d '' filepath; do
-  dir=$(dirname "$filepath")
+find "${REPOSITORY}/versions" -type f -name "pack.toml" -print0 | while IFS= read -r -d '' filepath; do
+	dir=$(dirname "$filepath")
 
-  IFS='/' read -ra parts <<< "${filepath#"$REPOSITORY/versions/"}"
-  loader="${parts[0]}"
-  minecraft="${parts[1]}"
+	declare -a parts=()
+	IFS='/' read -ra parts <<< "${filepath#"${REPOSITORY}/versions/"}"
+	declare -A modpack=(
+		[loader]="${parts[0]}"
+		[minecraft]="${parts[1]}"
+	)
+	unset -v parts
 
-  (
-    cd "$dir"
-    
-    # Skip Fabric & Quilt unless specified (to avoid issues with beta releases)
-    case "$loader" in
-      fabric)
-        version="$fabric_version"
-        ;;
-      quilt)
-        version="$quilt_version"
-        ;;
-      *)
-        version='latest'
-        ;;
-    esac
+	(
+		cd "$dir"
 
-    # Skip if version is unspecified
-    if [[ -z "$version" ]]; then
-      exit 0
-    fi
+		version=''
 
-    # Skip if mc1.7.10.forge
-    if [[ "$loader" == 'forge' && "$minecraft" == '1.7.10' ]]; then
-      exit 0
-    fi
+		# Skip Fabric & Quilt unless specified (to avoid issues with beta releases)
+		case "${modpack[loader]}" in
+			fabric|quilt)
+				version="${set_loader[${modpack[loader]}]}"
+				;;
+			*)
+				version='latest'
+				;;
+		esac
 
-    # Skip on error
-    if ! packwiz migrate loader "$version"; then
-      echo "Skipping loader!"
-      exit 1
-    fi
-  )
+		# Skip if version is unspecified
+		if [[ -z "$version" ]]; then
+			exit 0
+		fi
+
+		# Skip if mc1.7.10.forge
+		if [[ "${modpack[loader]}" == 'forge' && "${modpack[minecraft]}" == '1.7.10' ]]; then
+			exit 0
+		fi
+
+		if (( dry_run )); then
+			echo "--dry-run(mc${modpack[minecraft]}.${modpack[loader]}): packwiz migrate loader ${version}"
+			exit 0
+		elif ! packwiz migrate loader "$version"; then
+			# Skip on error
+			echo 'Skipping loader!'
+			exit 1
+		fi
+	)
 done

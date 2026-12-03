@@ -1,9 +1,8 @@
 root = true
 
-[*.sh]
-indent_style = space
-indent_size = 2
+[*]
+indent_style = tab
 
-[*.{yml,yaml}]
+[*.{yaml,yml}]
 indent_style = space
 indent_size = 2
