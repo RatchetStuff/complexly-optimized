@@ -45,8 +45,18 @@ anywhere else is not supported, the `Dockerfile` is not designed for that.
 
 ### Shell-based
 
-Various shell scripts written in `bash` are provided in the repository with 
-`-?|--help` included. Do install `bash` and `git`, then clone the repository 
-through `git` before developing.
+Various shell scripts written in `bash` are provided in the repository. Do 
+install `bash` and `git`, then clone the repository through `git` before 
+developing.
 
-Note that this will be phased out eventually with the addition of a justfile.
+You may optionally install `just` to run the scripts through the provided 
+`justfile`, which is a wrapper for said scripts.
+
+Building
+--------
+
+Run `just build` or `just export` to build/export all versions. Add 
+`--only <VERSION>` to export specific versions, for example, 
+`--only mc1.16.5.fabric`. Otherwise, replace `just build|export` with 
+`scripts/export.sh` from the root of the repository, they are functionally the 
+same.
