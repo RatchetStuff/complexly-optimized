@@ -1,13 +1,13 @@
 name = "Lithium"
-filename = "lithium-neoforge-0.26.4+mc26.3.jar"
+filename = "lithium-neoforge-0.26.5+mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gvQqBUqZ/versions/KDYrDhS5/lithium-neoforge-0.26.4%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/gvQqBUqZ/versions/yFgsHdZQ/lithium-neoforge-0.26.5%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "e79dc1c2ab30b968aaad323a92c93151759c5dcb4c78da57c1abf967245980a5885e8d3b8500e8403ad066a560892571044525a0d701b4b71f8586b3df9a9d6f"
+hash = "6b657a57892204ad66c5e4be785abb91cc50b74cb7e2ae573abb3757507811d6859556e4cc9b7c08938edd667f1c80300bf5e5c573b8239058185c4b040c74fc"
 
 [update]
 [update.modrinth]
 mod-id = "gvQqBUqZ"
-version = "KDYrDhS5"
+version = "yFgsHdZQ"
