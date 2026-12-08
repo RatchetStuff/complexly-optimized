@@ -1,13 +1,13 @@
 name = "Alfheim Lighting Engine"
-filename = "Alfheim-1.7-Dev-1.jar"
+filename = "Alfheim-1.7-Dev-2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9120252ba090619b816751d4ee9b5f2d0fa25303"
+hash = "4b4e55c7589a6a29a74771aef73f89bf5cb9ed51"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10014222
+file-id = 10116297
 project-id = 910715

@@ -1,13 +1,13 @@
 name = "Sodium"
-filename = "sodium-neoforge-0.8.15-beta.2+mc1.21.11.jar"
+filename = "sodium-neoforge-0.8.15+mc1.21.11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/AANobbMI/versions/f2SPZkvy/sodium-neoforge-0.8.15-beta.2%2Bmc1.21.11.jar"
+url = "https://cdn.modrinth.com/data/AANobbMI/versions/F0YAC5tk/sodium-neoforge-0.8.15%2Bmc1.21.11.jar"
 hash-format = "sha512"
-hash = "9de9d332169cabbefa67f15739cfb8eb87c3d33884cdfd6a00f8b4a8849695183c377164c44cbfbbd2a1dd9e24120790d22be501dca9e16d052509342c9de800"
+hash = "1181d559f35b3004b6df92874ed9b4966e37002377686848cfe78dc839554e458898dc2a3e035f9e34581273c9dc70c26263a72a91074f172bce024efaabab53"
 
 [update]
 [update.modrinth]
 mod-id = "AANobbMI"
-version = "f2SPZkvy"
+version = "F0YAC5tk"
