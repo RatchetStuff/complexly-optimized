@@ -1,0 +1,13 @@
+name = "Sodium"
+filename = "sodium-neoforge-0.9.4+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AANobbMI/versions/dlZOrj9H/sodium-neoforge-0.9.4%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "0d77bfdbecdfbc5317f72216dce50d5cc6d774f4650a172707556191b0e37f0c10a818bf240010b002f41cea246ba32bec158d6fafd1c418eace34949d7072ba"
+
+[update]
+[update.modrinth]
+mod-id = "AANobbMI"
+version = "dlZOrj9H"

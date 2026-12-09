@@ -1,0 +1,13 @@
+name = "Lithium"
+filename = "lithium-neoforge-0.27.0+mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gvQqBUqZ/versions/s3l6iF12/lithium-neoforge-0.27.0%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "be60f43a57f543fe592b3a101204b3fbaa2c59caa8bc8a3270cb2ab44cde3f1a3c482fed44524b82ea8a25259439ef76992442e6ef33df1b66a92554bef6fdc8"
+
+[update]
+[update.modrinth]
+mod-id = "gvQqBUqZ"
+version = "s3l6iF12"

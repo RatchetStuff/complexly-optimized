@@ -1,0 +1,15 @@
+name = "Complexly Optimized"
+author = "Ratchet"
+version = "26.12.1+mc26.4.fabric"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"
+
+[options]
+no-internal-hashes = true
