@@ -1,13 +1,13 @@
 name = "Entity Culling"
-filename = "entityculling-neoforge-1.12.2-mc1.20.2.jar"
+filename = "entityculling-neoforge-1.12.3-mc1.20.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/Q6uEMGIS/entityculling-neoforge-1.12.2-mc1.20.2.jar"
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/Z6FOR2Mp/entityculling-neoforge-1.12.3-mc1.20.2.jar"
 hash-format = "sha512"
-hash = "a23f473dcec43817d62fecfb874f9e9f5becae8fe8ef17d92967b5ef2bd05fb44e69ee56683606dc3de45a805447dd404e9f42db637f9f3d3fcebe46aafa3b6d"
+hash = "e1466262d16661d107bfd2100010d475ba6d1028672aae3d7e4ff21ca5274860f333b1ff8e7f705dabf40ca86cae76faa1e7bf266a6c9881ffb6433d11109821"
 
 [update]
 [update.modrinth]
 mod-id = "NNAgCjsB"
-version = "Q6uEMGIS"
+version = "Z6FOR2Mp"

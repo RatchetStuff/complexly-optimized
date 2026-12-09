@@ -1,13 +1,13 @@
 name = "Entity Culling"
-filename = "entityculling-fabric-1.12.2-mc1.21.10.jar"
+filename = "entityculling-fabric-1.12.3-mc1.21.10.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/iknkNsLi/entityculling-fabric-1.12.2-mc1.21.10.jar"
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/wNoOoPMA/entityculling-fabric-1.12.3-mc1.21.10.jar"
 hash-format = "sha512"
-hash = "6277ae75e5a11c6064b7fcefa05bd46dd3aed3ebf80b8c21917e85c3841ce6486005a3d5d307078dd8545541447c1556a5f7568218cbea21c513f0748c21f530"
+hash = "46912a05e2c3444daf453223bf456e71060324c9e68d17c1c9fe362753d910756faed49f4dcd6f5cfff33025c0a5f17ad9cb3d10a6f15883aec8c435756780b8"
 
 [update]
 [update.modrinth]
 mod-id = "NNAgCjsB"
-version = "iknkNsLi"
+version = "wNoOoPMA"
