@@ -1,13 +1,13 @@
 name = "Ixeris"
-filename = "Ixeris-4.6.11+1.20.1-forge.jar"
+filename = "Ixeris-4.7.0+1.20.1-forge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/3Rq06zkB/Ixeris-4.6.11%2B1.20.1-forge.jar"
+url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/ZxQf9bcZ/Ixeris-4.7.0%2B1.20.1-forge.jar"
 hash-format = "sha512"
-hash = "d65e09d7095ca192620a80687455523b3fc9c9831fb68653d0e6b797d280acbf5b1820d84d5d3a3a50283bfd06162db57ddb992f984c089dfe4caa7fcddc82c2"
+hash = "25ea202041eca9c7c7a6b33968dd6a758bf119c7e73d5117a638b683af349ed8260a764db480a1925a78022a97366b3eaf26c02756d1380cacb44489760355e4"
 
 [update]
 [update.modrinth]
 mod-id = "p8RJPJIC"
-version = "3Rq06zkB"
+version = "ZxQf9bcZ"
