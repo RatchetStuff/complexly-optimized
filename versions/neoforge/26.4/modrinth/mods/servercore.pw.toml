@@ -1,0 +1,13 @@
+name = "ServerCore"
+filename = "servercore-neoforge-1.6.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4WWQxlQP/versions/yPGYzJSj/servercore-neoforge-1.6.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "08e43f794558a14816ac5e116ce3fd9626d5a10fa3470720efe5be1e6392514def534aaec6fe044e6925e4e82d2624815a548b8adf8f832cdbc6a474507a1e38"
+
+[update]
+[update.modrinth]
+mod-id = "4WWQxlQP"
+version = "yPGYzJSj"
