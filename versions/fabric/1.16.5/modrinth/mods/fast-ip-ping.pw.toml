@@ -1,13 +1,13 @@
 name = "Fast IP Ping"
-filename = "fast-ip-ping-v1.0.12-mc1.16.5-fabric.jar"
+filename = "fast-ip-ping-v1.0.13-mc1.16.5-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/9mtu0sUO/versions/Wl0oDhKA/fast-ip-ping-v1.0.12-mc1.16.5-fabric.jar"
+url = "https://cdn.modrinth.com/data/9mtu0sUO/versions/DbkauCm7/fast-ip-ping-v1.0.13-mc1.16.5-fabric.jar"
 hash-format = "sha512"
-hash = "00c9941700d6e8b960c14dc14c351fe05e1d2aed08899f718f04e2f58e9e26cc903fcd8a499488280f5dbc1fffc1daa2aa435cff9864a37deaf27a9aaf6fb367"
+hash = "514f6d93739c35c5624d32f685bfc2f6b1aeb7f2bfe6b0eeb13dc87d2efb13c3615569acb3164be84fd4ee79b2bccaefe66ec1cd5e4ef13aa08a658b35ced2b8"
 
 [update]
 [update.modrinth]
 mod-id = "9mtu0sUO"
-version = "Wl0oDhKA"
+version = "DbkauCm7"
