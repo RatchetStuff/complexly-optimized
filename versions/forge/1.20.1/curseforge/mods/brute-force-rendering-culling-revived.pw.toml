@@ -1,13 +1,13 @@
 name = "Brute Force Rendering Culling Revived"
-filename = "Brute-Force-Culling-Revived-forge-1.20.1-2.2.7.jar"
+filename = "Brute-Force-Culling-Revived-forge-1.20.1-2.2.8.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "869dd1770dbac8f9d1b5a1bd352310531f6d1669"
+hash = "c876b202320077c9307aebac26aa2fc30db671d5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9809905
+file-id = 10241656
 project-id = 1519201
