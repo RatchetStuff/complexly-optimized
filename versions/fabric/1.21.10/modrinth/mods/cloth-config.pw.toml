@@ -1,13 +1,13 @@
 name = "Cloth Config API"
-filename = "cloth-config-20.0.149-fabric.jar"
+filename = "cloth-config-20.0.168-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9s6osm5g/versions/qMxkrrmq/cloth-config-20.0.149-fabric.jar"
+url = "https://cdn.modrinth.com/data/9s6osm5g/versions/437lpfdm/cloth-config-20.0.168-fabric.jar"
 hash-format = "sha512"
-hash = "df1d9e0349dc64fc0859f17b65b67b0d7745a26b4905e87fc148ddebc0285de51a3255848599f0d5ee24f6aab00fbac4849d40bb9052936eaa452d216c7ada62"
+hash = "d6ac1111ea26feb1a0da9b281e24fba006354609ae44cde337490b1ae8192f1dc9ed2425c564a072b98df364ba692b61de386d59f5d70e51811eb44484c1badc"
 
 [update]
 [update.modrinth]
 mod-id = "9s6osm5g"
-version = "qMxkrrmq"
+version = "437lpfdm"

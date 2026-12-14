@@ -1,13 +1,13 @@
 name = "Cloth Config API"
-filename = "cloth-config-neoforge-26.3.161.jar"
+filename = "cloth-config-neoforge-26.3.172.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9s6osm5g/versions/KWfYVFYi/cloth-config-neoforge-26.3.161.jar"
+url = "https://cdn.modrinth.com/data/9s6osm5g/versions/me0X3Hfe/cloth-config-neoforge-26.3.172.jar"
 hash-format = "sha512"
-hash = "4dc4df89d6b31b329bfab58d48a388e4c550ecfd27fe0868c70f6b48d5a1defdfd12b4892ffc2ca13c4e18e296fa5fd807d704095a399f68dd0b861e3f26c0ea"
+hash = "36a20748f056c3dbed229a8c96c752a7d67c0ef8b70af108ccc31b5ce17164fd3c796cd32f98f06e0d02ac5ed0e48e84870f8febda21189b1e7a306df229984b"
 
 [update]
 [update.modrinth]
 mod-id = "9s6osm5g"
-version = "KWfYVFYi"
+version = "me0X3Hfe"
