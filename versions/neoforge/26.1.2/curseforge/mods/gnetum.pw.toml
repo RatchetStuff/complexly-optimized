@@ -1,13 +1,13 @@
 name = "Gnetum"
-filename = "Gnetum-4.6.5-26.1.2-neoforge.jar"
+filename = "Gnetum-4.7.0-26.1.2-neoforge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "b8aed7eb7579eb17ece7db949d6537603d143d6d"
+hash = "b86a8734f1da3682dcd51dba5a640f3a3a31ef4d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9643744
+file-id = 10298618
 project-id = 1220460

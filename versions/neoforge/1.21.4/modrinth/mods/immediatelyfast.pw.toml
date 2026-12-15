@@ -1,13 +1,13 @@
 name = "ImmediatelyFast"
-filename = "ImmediatelyFast-NeoForge-1.8.7+1.21.4.jar"
+filename = "ImmediatelyFast-NeoForge-1.8.8+1.21.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/5ZwdcRci/versions/akEJ6o1m/ImmediatelyFast-NeoForge-1.8.7%2B1.21.4.jar"
+url = "https://cdn.modrinth.com/data/5ZwdcRci/versions/Ld9FGTaa/ImmediatelyFast-NeoForge-1.8.8%2B1.21.4.jar"
 hash-format = "sha512"
-hash = "0ab963864b3ef157826e6881488731b01fa0c753864cc488ced962e93c82f16bc61a2eb491431290a5a45fe7db128d3157ba2a8958e76d89b3272129f85b2cba"
+hash = "e0687cf807d99556348b9c50b3a9a2ae183d64727980bfb7a1d2601146318c99fc954d24a611076835e324efbf1dfeb6902c30b75dd3d4d8a3a4862992b83ca5"
 
 [update]
 [update.modrinth]
 mod-id = "5ZwdcRci"
-version = "akEJ6o1m"
+version = "Ld9FGTaa"

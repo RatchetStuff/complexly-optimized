@@ -1,13 +1,13 @@
 name = "Ixeris"
-filename = "Ixeris-4.7.0+1.21.11-neoforge.jar"
+filename = "Ixeris-4.7.1+1.21.11-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/t45m93Zc/Ixeris-4.7.0%2B1.21.11-neoforge.jar"
+url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/iMGspi4N/Ixeris-4.7.1%2B1.21.11-neoforge.jar"
 hash-format = "sha512"
-hash = "3be24ed1e23375b07c4e0ddd27e825119c6ae2e735c89afcccbbd323e357619d877cbac37e7053e074cc373f64c94e340818d5819e2ac3a26170abffc614ea46"
+hash = "28a1555034ecd7b42c1db2e1f93b0eb875ebc043ef79dbd5170bc15bc47f8db5a30440313088190346b9051fe2e16c29b6377da0596b465820ee679a296c5069"
 
 [update]
 [update.modrinth]
 mod-id = "p8RJPJIC"
-version = "t45m93Zc"
+version = "iMGspi4N"

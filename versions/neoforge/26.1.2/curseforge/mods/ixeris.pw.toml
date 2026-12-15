@@ -1,13 +1,13 @@
 name = "Ixeris"
-filename = "Ixeris-4.7.0-26.1.2-neoforge.jar"
+filename = "Ixeris-4.7.1-26.1.2-neoforge.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "1d99fbc14d72a95c1b4c73b44899b81909fc1fb1"
+hash = "2271097a7b73b4f061059067b7997bfbd36e2ce4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10164852
+file-id = 10298793
 project-id = 1285307
