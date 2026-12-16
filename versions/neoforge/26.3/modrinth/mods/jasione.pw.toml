@@ -1,13 +1,13 @@
 name = "Jasione"
-filename = "jasione-1.0.9+26.1.2-neoforge.jar"
+filename = "jasione-1.1.0+26.1.2-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qlDkBPij/versions/qUkhI2Ba/jasione-1.0.9%2B26.1.2-neoforge.jar"
+url = "https://cdn.modrinth.com/data/qlDkBPij/versions/TkVas8dO/jasione-1.1.0%2B26.1.2-neoforge.jar"
 hash-format = "sha512"
-hash = "cb4c8c26fe47f1a696e9f2fa171918dfb74364e52bf827acb38797853b64ff009e95acdf9a265a6aa8818df0354aa14a289d9712aff040e59a160c5c22b5573a"
+hash = "2d2f26ada9efde3eb04262bcf7d3b0770d6c49de61f2082afe537c769f61d67b12c49e7f39c98b601a8b8a3b4c73ba3b448f749197ffed144972b7ede72ff5a7"
 
 [update]
 [update.modrinth]
 mod-id = "qlDkBPij"
-version = "qUkhI2Ba"
+version = "TkVas8dO"

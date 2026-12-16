@@ -1,13 +1,13 @@
 name = "AsyncParticles"
-filename = "AsyncParticles-21.1.5.1-alpha.1-1.21.1.jar"
+filename = "AsyncParticles-21.1.5.1-alpha.2-1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "5e53ad45fe04b65fc297350797fb11782902ced4"
+hash = "6f210802264a6aae4590eca8f69269d435c6d26a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10304040
+file-id = 10355679
 project-id = 1215753

@@ -1,13 +1,13 @@
 name = "Jasione"
-filename = "jasione-1.0.9+1.18.2-forge.jar"
+filename = "jasione-1.1.0-1.18.2-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0332386ee668fcb42aac62bb19e5f40897b33c3a"
+hash = "203b6a94122df1ece33091c6ef505dfd2048956a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9036005
+file-id = 10352746
 project-id = 1595495

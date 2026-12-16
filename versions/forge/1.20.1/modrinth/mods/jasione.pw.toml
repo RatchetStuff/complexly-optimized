@@ -1,13 +1,13 @@
 name = "Jasione"
-filename = "jasione-1.0.9+1.20.1-forge.jar"
+filename = "jasione-1.1.0+1.20.1-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qlDkBPij/versions/Rd9tmb33/jasione-1.0.9%2B1.20.1-forge.jar"
+url = "https://cdn.modrinth.com/data/qlDkBPij/versions/3QmLkSlR/jasione-1.1.0%2B1.20.1-forge.jar"
 hash-format = "sha512"
-hash = "4b95a47e3cfdf17477e3cb977ac12d3042e041ac8ec904bcd66a5b33211789d659ffc3fcfc29bb55bb8b3ecd7c581076d4d3f4c56579450b7edadc780bc241d6"
+hash = "ec639c56fd3cae72674f261f7e3e129eecf8eebd9a06838fa3c160cef3e7535c0dba9267df4e7231f841bf675b6898244688a35586fa5f412583c5f45893d556"
 
 [update]
 [update.modrinth]
 mod-id = "qlDkBPij"
-version = "Rd9tmb33"
+version = "3QmLkSlR"

@@ -1,13 +1,13 @@
 name = "AsyncParticles"
-filename = "AsyncParticles-20.1.4.8+1.20.1.jar"
+filename = "AsyncParticles-20.1.5.1-alpha.1+1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/c3onkd5k/versions/DtGEOczq/AsyncParticles-20.1.4.8%2B1.20.1.jar"
+url = "https://cdn.modrinth.com/data/c3onkd5k/versions/kAv1HKdv/AsyncParticles-20.1.5.1-alpha.1%2B1.20.1.jar"
 hash-format = "sha512"
-hash = "0d6ac9e5bc2471f95f2dd16b03b02203c2f3188f7af6d2dd8858aa0b50833d134230f3858c3675cf0ab7e75bf6f2f6dca9ebd98910fbf90cb7018115c761c226"
+hash = "2924c77c7e1f93a8cbc0a37a806e86fd21f9d92a8741215c7ba006b65bf90be19195be950db5ce255f670495b17fbba111147515427dafff054c8af612bc3ca9"
 
 [update]
 [update.modrinth]
 mod-id = "c3onkd5k"
-version = "DtGEOczq"
+version = "kAv1HKdv"
