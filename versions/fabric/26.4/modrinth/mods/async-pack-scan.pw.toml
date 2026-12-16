@@ -1,0 +1,13 @@
+name = "Async Pack Scan"
+filename = "async-pack-scan-26.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FuRR0tKd/versions/HtPNyeeK/async-pack-scan-26.4.0.jar"
+hash-format = "sha512"
+hash = "1d1b556602665d25ab38d2828f1793975de7d4de2f5aeef13ace5c6edd5e29dc2dd9d08a5506ca6ad06c1ff4ebb236bf797bd110f50b6cbd732b490551596400"
+
+[update]
+[update.modrinth]
+mod-id = "FuRR0tKd"
+version = "HtPNyeeK"

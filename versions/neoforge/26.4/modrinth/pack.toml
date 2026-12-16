@@ -1,0 +1,15 @@
+name = "Complexly Optimized"
+author = "Ratchet"
+version = "26.12.1+mc26.4.neoforge"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+
+[versions]
+minecraft = "26.4"
+neoforge = "26.4.0.0-beta"
+
+[options]
+no-internal-hashes = true

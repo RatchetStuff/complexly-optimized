@@ -1,0 +1,13 @@
+name = "Config Manager"
+filename = "ConfigManager-neoforge-26.4-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jlNms3Jp/versions/PXJ2LxJI/ConfigManager-neoforge-26.4-1.2.0.jar"
+hash-format = "sha512"
+hash = "7b8a3b2a1a9de1c942a62fddb4542f077bebe84a513aae02fb20654b2a42ac71b54e8cbd22f5964fcdc565cbc0b89b879ebb2f1bf0b7295657eea075c3808ac2"
+
+[update]
+[update.modrinth]
+mod-id = "jlNms3Jp"
+version = "PXJ2LxJI"
