@@ -1,13 +1,13 @@
 name = "MixinBooter"
-filename = "!mixinbooter-12.7.jar"
+filename = "!mixinbooter-12.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2e54c4689397c5a1f95fd1c4f65986d695d09808"
+hash = "7dd7fb8881ae585e384faa795e7b3aaf0dc8739f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10090201
+file-id = 10415300
 project-id = 419286
