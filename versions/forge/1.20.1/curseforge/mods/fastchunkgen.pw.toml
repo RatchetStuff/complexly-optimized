@@ -1,13 +1,13 @@
 name = "FastChunkGen"
-filename = "fastchunkgen-0.50-all.jar"
+filename = "fastchunkgen-0.51-all.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3ae82796ae58fdd90a1cd4475afdec6e4c15fd2a"
+hash = "e36f83a5f8ffcd549ae82a4a4bddd18f9c3e3698"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10241640
+file-id = 10438943
 project-id = 1628827
