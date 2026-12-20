@@ -1,13 +1,13 @@
 name = "Better Block Entities"
-filename = "bbe-neoforge-1.4.1+mc26.3.jar"
+filename = "bbe-neoforge-1.5.0+mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/BjouYEFw/bbe-neoforge-1.4.1%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/V8BCsmxk/bbe-neoforge-1.5.0%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "94cb8310ce80807419d6b1c1f44c183cc78d6095e6965063dcd782bac323c7a7ec97a8c0df6dfdd8e62ded5e1835e4ff3ca11417c94f6139be3b12c28a70ccf7"
+hash = "1cc1fab644aad8b76a5db9dcbc9f32223450accaa03d3f8e6027d9dd380fab27a76b0cf9c6a5f2643edef00d456ffd188c305a3ca531fdcfef0c0c440e7dc1f8"
 
 [update]
 [update.modrinth]
 mod-id = "ONZm0H7Y"
-version = "BjouYEFw"
+version = "V8BCsmxk"
