@@ -1,13 +1,13 @@
 name = "Fast Server Pings"
-filename = "FastServerPings-1.1.5+26.4.jar"
+filename = "FastServerPings-1.1.6+26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/5eVpQJSP/versions/ULVx1pVA/FastServerPings-1.1.5%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/5eVpQJSP/versions/2rMo4j05/FastServerPings-1.1.6%2B26.4.jar"
 hash-format = "sha512"
-hash = "0281c57eb13e1031d8a6ca7d423a8f2f054304ff5d4e74ccfcb6ab3bde5e129b08087c2baa79d6b081e915216f1d2760ef8d9e4814599e8c245d424aad2d005f"
+hash = "cf87a2a7ac8562e7744d2e77529b997d16093a785693af08d7072d3a06972537208a4e0ebe389137b5543cf9ff18339b0b8c0a47f8be0a2902418d5ff79bda83"
 
 [update]
 [update.modrinth]
 mod-id = "5eVpQJSP"
-version = "ULVx1pVA"
+version = "2rMo4j05"
