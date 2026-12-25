@@ -1,13 +1,13 @@
 name = "Beddium"
-filename = "beddium-mc1.7.10-1.2.5-j8.jar"
+filename = "beddium-mc1.7.10-1.3.0-j25.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "2c4e1d08d00fe3ff19db6637b8de3d54e8cb534a"
+hash = "f447a883c92d946666368b6943d49c91823140af"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8423631
+file-id = 10598955
 project-id = 1065808

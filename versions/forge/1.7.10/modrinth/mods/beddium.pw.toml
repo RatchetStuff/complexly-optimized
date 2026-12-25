@@ -1,13 +1,13 @@
 name = "Beddium"
-filename = "beddium-mc1.7.10-1.2.5-j8.jar"
+filename = "beddium-mc1.7.10-1.3.0-j25.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/kPtHpb7z/versions/18caN6tr/beddium-mc1.7.10-1.2.5-j8.jar"
+url = "https://cdn.modrinth.com/data/kPtHpb7z/versions/1EtOt6A3/beddium-mc1.7.10-1.3.0-j25.jar"
 hash-format = "sha512"
-hash = "68c94e47052cf259bbd1924abdde590e71fca15f94ac1e6adbc503266c52798e9e200100f6f9c3a6862ad9c3edc4cbd0a6c371a7e3dc6b4e5749e58e5472c4fb"
+hash = "0279db658fafec268b64b3d8ec9ac8251af14ba4f4b4881a218aa5ce213ae24187c5e341b47c98e66788b0d3e3218edda45fdf7e6cdf869cd8d2c2dbca717e98"
 
 [update]
 [update.modrinth]
 mod-id = "kPtHpb7z"
-version = "18caN6tr"
+version = "1EtOt6A3"
