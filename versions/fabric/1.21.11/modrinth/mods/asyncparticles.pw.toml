@@ -1,13 +1,13 @@
 name = "AsyncParticles"
-filename = "AsyncParticles-21.11.2.8+1.21.11.jar"
+filename = "AsyncParticles-21.11.5.1-alpha.1+1.21.11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/c3onkd5k/versions/ATfQxLJh/AsyncParticles-21.11.2.8%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/c3onkd5k/versions/lAnVU3SN/AsyncParticles-21.11.5.1-alpha.1%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "36d148176ba0f209015c12343db04f91988ac2d172f26a49b9481c00a5e678b8386a20eac4447d84a42b052371d6db146fffe6bbb157d49d5ebe6b8564c8d5da"
+hash = "be14ec4075dc75fb092a0f7793487cb5c92a3bf630bfb839331f3b999013c39897c3e174c18075c2f28b188ca59f51935980a22ae7646172087a5e5afe88e4eb"
 
 [update]
 [update.modrinth]
 mod-id = "c3onkd5k"
-version = "ATfQxLJh"
+version = "lAnVU3SN"
