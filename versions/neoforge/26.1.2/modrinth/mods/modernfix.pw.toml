@@ -1,13 +1,13 @@
 name = "ModernFix"
-filename = "modernfix-neoforge-5.29.1+mc26.1.2.jar"
+filename = "modernfix-neoforge-5.29.2+mc26.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nmDcB62a/versions/372SeeIb/modernfix-neoforge-5.29.1%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/PMZ7xFxp/modernfix-neoforge-5.29.2%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "21c9b8bf5974381fdcf4415cdf65806c90aa234c0f1b5341d4af602f1685cbee53a725023979c1a0d51ad5d5a9972a80e49a33de4b8802266894c3aca09ff546"
+hash = "134f31631864f59a95a4c7d3538c9784eefab199cbb6785960fde957e222b90e09db49c961124464ad39a26d35ca9baba48ae3584d731c0bd24561c53d6a8671"
 
 [update]
 [update.modrinth]
 mod-id = "nmDcB62a"
-version = "372SeeIb"
+version = "PMZ7xFxp"

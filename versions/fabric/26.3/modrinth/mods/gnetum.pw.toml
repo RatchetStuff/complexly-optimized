@@ -1,13 +1,13 @@
 name = "Gnetum"
-filename = "Gnetum-4.7.0+26.3-fabric.jar"
+filename = "Gnetum-4.8.0+26.3-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7MoE34WK/versions/oUppEuoU/Gnetum-4.7.0%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/7MoE34WK/versions/VXL3JeOJ/Gnetum-4.8.0%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "113e220ba2cfbd2219ae976cbda0a171b5a137c8385e7306c8db0409e2a7f7abc6b7cc89b0863f662f5480b306870723bf6f80ffc9f8117c54f1fd3d9bbd3354"
+hash = "31f249836e9d46c73d905e42378f151bfd6f90503e51b3171ccf0548f26c7084d379baaf2b723bb9a4e8d733f6c3b618bc9119a9d9dc065171693331e790c7fd"
 
 [update]
 [update.modrinth]
 mod-id = "7MoE34WK"
-version = "oUppEuoU"
+version = "VXL3JeOJ"

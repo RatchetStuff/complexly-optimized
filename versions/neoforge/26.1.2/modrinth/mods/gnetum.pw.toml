@@ -1,13 +1,13 @@
 name = "Gnetum"
-filename = "Gnetum-4.7.0+26.1.2-neoforge.jar"
+filename = "Gnetum-4.8.0+26.1.2-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7MoE34WK/versions/Hj4a19k1/Gnetum-4.7.0%2B26.1.2-neoforge.jar"
+url = "https://cdn.modrinth.com/data/7MoE34WK/versions/5vvgzt0N/Gnetum-4.8.0%2B26.1.2-neoforge.jar"
 hash-format = "sha512"
-hash = "2d908e3eece8bac39eefbdff8ae7a6470f12025e5e8fd440de271822aa7bfe95eb13540d1f4ca8bbcbfac292d229fe8c19cdfb2b10cad2d8d40f35c11add42da"
+hash = "f8738d6b860b4f7263e4041378f37877ba014bda689b98a56ed490ace8063eb4d5738c876381b859bff5a4729d1f005d6b524b54131928231048fd6b9e5f2d43"
 
 [update]
 [update.modrinth]
 mod-id = "7MoE34WK"
-version = "Hj4a19k1"
+version = "5vvgzt0N"
