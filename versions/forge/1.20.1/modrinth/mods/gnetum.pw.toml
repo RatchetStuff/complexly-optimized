@@ -1,13 +1,13 @@
 name = "Gnetum"
-filename = "gnetum-2.5.2+1.20.1-forge.jar"
+filename = "gnetum-2.5.3+1.20.1-forge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/7MoE34WK/versions/hAhtTdKX/gnetum-2.5.2%2B1.20.1-forge.jar"
+url = "https://cdn.modrinth.com/data/7MoE34WK/versions/OTbHIx4D/gnetum-2.5.3%2B1.20.1-forge.jar"
 hash-format = "sha512"
-hash = "3583c9fb5f25005acd82ba7e393021784ee5b24b015ba7c57b4738d8b160efdc3a79a064fce167ee5a559af301a3e2e274dadb5749a0ca67253d7a6d68ff781d"
+hash = "2142b7b4bc46a30fc02e931a259be0260c021c5803d4cdd98eef085ec559e58ec007ffb5e9fc474d26b0abdc9098d309a9098383f8c50200a6bb9fae404f4fe7"
 
 [update]
 [update.modrinth]
 mod-id = "7MoE34WK"
-version = "hAhtTdKX"
+version = "OTbHIx4D"
