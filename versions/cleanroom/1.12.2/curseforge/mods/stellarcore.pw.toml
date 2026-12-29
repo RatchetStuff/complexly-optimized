@@ -1,13 +1,13 @@
 name = "StellarCore"
-filename = "StellarCore-1.6.13.jar"
+filename = "StellarCore-1.6.14.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "87d43a26105eb47c063933ba9cddab35ffb6ae6c"
+hash = "5c558b091c2d6028741ce505a36b75bb7f79bf6a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10375824
+file-id = 10681443
 project-id = 1064321

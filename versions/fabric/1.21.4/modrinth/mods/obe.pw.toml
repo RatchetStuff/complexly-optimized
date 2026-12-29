@@ -1,13 +1,13 @@
 name = "Optimized Block Entities [OBE]"
-filename = "obe+1.21.4-2.0.0-beta.7.jar"
+filename = "obe+1.21.4-2.0.0-beta.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/AtOSAunf/versions/nrFbFFWt/obe%2B1.21.4-2.0.0-beta.7.jar"
+url = "https://cdn.modrinth.com/data/AtOSAunf/versions/iqEvQZ9c/obe%2B1.21.4-2.0.0-beta.9.jar"
 hash-format = "sha512"
-hash = "2de06eb8273a8807596777d7455fc54cd25db492943c06ee06e265f7186e75351a3a0ed3f6ce3464e7a0e212087ba62585bbc66df7dccbed458be8e61b4a2fce"
+hash = "268ed4e62cfb39425f661bf75a3cda063fea7ea0a907095f1b7559a48d40cc06a90811db5b4ab5abbbfe07dc67cd003bcee567dc28737059b8fe94706d938e37"
 
 [update]
 [update.modrinth]
 mod-id = "AtOSAunf"
-version = "nrFbFFWt"
+version = "iqEvQZ9c"
