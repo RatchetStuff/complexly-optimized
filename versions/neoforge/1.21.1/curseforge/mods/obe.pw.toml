@@ -1,13 +1,13 @@
 name = "Optimized Block Entities [OBE]"
-filename = "obe-1.21.1-neoforge-2.0.0-beta.9.jar"
+filename = "obe-1.21.1-neoforge-2.0.0-beta.10.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "cbb7dbe4738998109e0d388c1082c38f1ae76ee2"
+hash = "e0bd7039efe5bf3ccfe417924c30af84a40fe67f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10689898
+file-id = 10739922
 project-id = 1575743
